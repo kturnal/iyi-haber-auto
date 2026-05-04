@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sample Good News</title>
+    <link>https://example.com</link>
+    <item>
+      <title>New education project improves science access for 120 students</title>
+      <link>https://example.com/story-a?utm_source=test</link>
+      <guid>story-a</guid>
+      <pubDate>Mon, 04 May 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[A local education project created a practical science program for 120 students and expanded access with measurable outcomes for the community.]]></description>
+    </item>
+    <item>
+      <title>Coastal recycling initiative cuts plastic waste by 35 percent</title>
+      <link>https://example.com/story-b</link>
+      <guid>story-b</guid>
+      <pubDate>Mon, 04 May 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[A civic recycling initiative reduced plastic waste by 35 percent, showing a concrete environmental improvement with public reporting.]]></description>
+    </item>
+  </channel>
+</rss>

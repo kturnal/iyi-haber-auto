@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iyi-haber-auto"
+version = "0.1.0"
+description = "Human-in-the-loop editorial assistant for positive news discovery and Instagram draft preparation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Kagan Batuker" }
+]
+dependencies = []
+
+[project.scripts]
+iyi-haber = "iyi_haber_auto.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["iyi_haber_auto*"]
+
+[tool.unittest]
+start-dir = "tests"
